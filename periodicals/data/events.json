@@ -30049,5 +30049,41 @@
     "startTimestamp": 1796144400,
     "type": "hab-sale",
     "ultra": true
+  },
+  {
+    "endTimestamp": 1796317200,
+    "id": "event-12-2",
+    "message": "80% OFF HEN HOUSES!",
+    "multiplier": 0.2,
+    "startTimestamp": 1796230800,
+    "type": "hab-sale",
+    "ultra": false
+  },
+  {
+    "endTimestamp": 1796317200,
+    "id": "event-12-2-2",
+    "message": "4x PIGGY GROWTH!",
+    "multiplier": 4,
+    "startTimestamp": 1796230800,
+    "type": "piggy-boost",
+    "ultra": false
+  },
+  {
+    "endTimestamp": 1796403600,
+    "id": "event-12-3",
+    "message": "4x DRONE REWARDS!",
+    "multiplier": 4,
+    "startTimestamp": 1796317200,
+    "type": "drone-boost",
+    "ultra": false
+  },
+  {
+    "endTimestamp": 1796403600,
+    "id": "ultra-12-3",
+    "message": "75% OFF VEHICLES!",
+    "multiplier": 0.25,
+    "startTimestamp": 1796317200,
+    "type": "vehicle-sale",
+    "ultra": true
   }
 ]
